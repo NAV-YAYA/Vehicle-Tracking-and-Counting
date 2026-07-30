@@ -1,0 +1,20 @@
+# Virtual Environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+
+# Model weights (download automatically)
+*.pt
+
+# Output videos
+output/*.mp4
+
+# OS files
+.DS_Store
+Thumbs.db
